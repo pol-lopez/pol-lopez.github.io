@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>Page not found</title>
+<link rel="preload" href="/assets/fonts/bricolage_grotesque.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument_sans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<main class="panel" id="notfound">
+  <p class="brand">aescot</p>
+  <h1 data-i18n="notfound.title">Page not found</h1>
+  <p data-i18n="notfound.body">This address does not lead anywhere on this site.</p>
+  <div class="actions">
+    <a class="btn btn-secondary" href="/" data-i18n="notfound.home">Go to the start page</a>
+  </div>
+</main>
+<main class="panel" id="invite" hidden>
+  <p class="brand">aescot</p>
+  <h1 data-i18n="invite.title">You're invited to a group on aescot</h1>
+  <div class="code-row">
+    <div class="code-box">
+      <span class="code-label" data-i18n="invite.codeLabel">Invite code</span>
+      <code id="code"></code>
+    </div>
+    <button class="btn btn-secondary btn-small" id="copy" type="button" data-i18n="invite.copy">Copy</button>
+  </div>
+  <p class="sr-only" id="copy-status" role="status"></p>
+  <div class="actions">
+    <a class="btn btn-primary" id="open" href="#" data-i18n="invite.open">Open in aescot</a>
+    <a class="btn btn-secondary" id="download" href="https://github.com/pol-lopez/pol-lopez.github.io/releases/latest/download/aescot.apk" data-i18n="download">Download the app</a>
+  </div>
+  <section class="note">
+    <h2 data-i18n="invite.stepsTitle">How to join</h2>
+    <ol>
+      <li data-i18n="invite.step1">Download and install the app. Allow installs from your browser when Android asks.</li>
+      <li data-i18n="invite.step2">Come back and tap Open in aescot, or open the app and paste the code.</li>
+    </ol>
+  </section>
+</main>
+<script src="/assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.pol_lopez.aescot",
+      "sha256_cert_fingerprints": [
+        "99:9D:AC:CD:2B:25:3A:13:C6:A2:32:8C:95:40:31:5A:C8:1D:C9:3C:9F:D1:FC:A7:E4:9F:58:70:E7:F7:32:05"
+      ]
+    }
+  }
+]
